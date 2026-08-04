@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+body{
+    background-color: aliceblue;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    height: fit-content;
+}
+
+.menu svg {
+ padding: 0px;
+ margin: 0px;
+ height: 40px;
+ width: 40px;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu button:active {
+    background-color: #57657f
+}
+
+.menu button {
+    max-width: min-content;
+    max-height: min-content;
+    border: none;
+    background-color: #63708a;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 5px;
+    padding-right: 7px;
+    padding-left: 7px;
+}
+
+.menu path {
+    stroke:#ffffff ;
+    stroke-linecap: round;
+}
+
+.grid-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    max-width:100vw ;
+    gap: clamp(40px,7vw, 80px);
+}
+
+.grid-row p {
+    max-width: 350px;
+}
+
+.LatestArticleHeading {
+    justify-items: center;
+}
+
+.middle {
+    justify-items: center;
+    margin-top: 100px;
+}
+
+.start {
+    justify-items: center;
+}
+
+
+.navbar {
+    display: grid;
+    position: fixed;
+    min-width: 100%;
+    background-color: #2b3951;
+    margin-top: 0px;
+    top: 0;
+    min-height: fit-content;
+}
+
+.navbar img {
+    align-self: center;
+    width: auto;
+    height: 30px;
+}
+
+.start h1 {
+    text-align: center;
+    font-size: clamp(10px, 8vw, 60px);
+    margin-bottom: 20px;
+    font-family: "IBM Plex Serif";
+    font-weight: 400;
+    color:#303b4d;
+}
+
+.start p {
+    font-size:clamp(10px, 5vw, 25px);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252525;
+    text-align: center;
+}
+
+.start input[type="search"] {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 40px;
+    max-width:600px;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    font-size: 17px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 0;
+    border: 3px solid #63708A;
+    border-radius: 5px;
+    max-width: 600px;
+    width: 90%;
+    justify-self: center;
+}
+
+.start button {
+    height: 40px;
+    width: 60px;
+    margin: 0;
+    border: 0;
+    background-color:#63708A;
+}
+
+.start button:active {
+    background-color:#63708A;
+}
+
+.start input::placeholder {
+ font-size: 17px;
+}
+
+
+
+.search-bar svg {
+    max-width: 48px;
+    max-height: 38px;
+}
+
+.LatestArticleHeading h1{
+    font-family: "Stack Sans Headline";
+    font-size: 35px;
+    color: #303B4D;
+    font-weight: 400;
+}
+
+.LatestArticleHeading {
+    margin-top: 55px;
+}
+
+.grid-row h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    color: #1b1a1a;
+
+}
+
+.grid-row p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252525;
+}
+
+.grid-row button {
+    border: none;
+    background-color: #303B4D;
+    border-radius: 10px;
+    height: 35px;
+    max-width:200px ;
+    width: 90%;
+    min-width: 150px;
+}
+
+.grid-row button h6 {
+    text-align: left;
+    color: white;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 0;
+    margin-top: 5px;
+    margin-left: 3px;
+}
+
+.button-insides {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.arrow:hover {
+    display: block;
+}
+
+.arrow {
+    margin-top: 2px;
+}
+
+.about {
+    margin-top: 60px ;
+    margin-left: 50px ;
+}
+
+.about h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #303B4D;
+    margin: 0;
+    font-size: clamp(30px, 9vw, 45px);
+    font-weight: 400;
+}
+
+.about p {
+    font-family: Arial, Helvetica, sans-serif;
+}
